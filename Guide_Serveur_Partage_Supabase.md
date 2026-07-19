@@ -13,7 +13,7 @@ constats terrain en temps réel.
    GitHub depuis PointSan Mobile ; sinon email + mot de passe).
 3. Clique **New project**.
 4. Renseigne :
-   - **Name** : `pointsan` (ou ce que tu veux, c'est juste un repère pour toi)
+   - **Name** : `pointsan-dwh` (ou ce que tu veux, c'est juste un repère pour toi)
    - **Database Password** : génère-en un et **note-le quelque part en sécurité**
      (un gestionnaire de mots de passe, pas un post-it) — tu n'en auras normalement
      plus besoin après cette étape, mais il vaut mieux le garder.
