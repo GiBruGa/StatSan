@@ -1,7 +1,7 @@
-# UrBizia — PlanSan : créer le serveur partagé (Supabase)
+# PointSan : créer le serveur partagé (Supabase)
 
 Ce guide t'emmène jusqu'à un serveur en ligne, gratuit, que je pourrai ensuite
-brancher à PlanSan Mobile pour que tous les utilisateurs partagent les mêmes
+brancher à PointSan Mobile pour que tous les utilisateurs partagent les mêmes
 constats terrain en temps réel.
 
 ---
@@ -10,10 +10,10 @@ constats terrain en temps réel.
 
 1. Va sur [supabase.com](https://supabase.com) → **Start your project**.
 2. Inscris-toi (le plus simple : bouton « Continue with GitHub » si tu as un compte
-   GitHub depuis PlanSan Mobile ; sinon email + mot de passe).
+   GitHub depuis PointSan Mobile ; sinon email + mot de passe).
 3. Clique **New project**.
 4. Renseigne :
-   - **Name** : `urbizia-plansan` (ou ce que tu veux, c'est juste un repère pour toi)
+   - **Name** : `pointsan` (ou ce que tu veux, c'est juste un repère pour toi)
    - **Database Password** : génère-en un et **note-le quelque part en sécurité**
      (un gestionnaire de mots de passe, pas un post-it) — tu n'en auras normalement
      plus besoin après cette étape, mais il vaut mieux le garder.
@@ -54,8 +54,8 @@ C'est tout — aucune configuration supplémentaire nécessaire, je m'occupe du 
 
 ## Étape 2ter — Ajouter la table de la base toilettes (mise à jour ultérieure)
 
-Cette étape vient s'ajouter après coup, pour permettre à PlanSan Mobile de récupérer
-la base toilettes complète publiée depuis PlanSan desktop, sans attendre une nouvelle
+Cette étape vient s'ajouter après coup, pour permettre à PointSan Mobile de récupérer
+la base toilettes complète publiée depuis PointSan desktop, sans attendre une nouvelle
 version de l'app.
 
 1. Dans **SQL Editor**, nouvelle requête.
@@ -64,7 +64,7 @@ version de l'app.
 4. Vérifie dans **Table Editor** qu'une nouvelle table `toilettes_base` est apparue.
 
 Cette table reste vide tant que tu n'as pas cliqué une première fois sur **☁ Publier
-la base toilettes** dans PlanSan desktop.
+la base toilettes** dans PointSan desktop.
 
 ---
 
@@ -86,7 +86,7 @@ la base toilettes** dans PlanSan desktop.
 Envoie-moi le **Project URL** et la clé **anon public** dans notre conversation.
 Je m'en sers pour :
 
-- Brancher PlanSan Mobile dessus (synchronisation automatique entre tous les
+- Brancher PointSan Mobile dessus (synchronisation automatique entre tous les
   téléphones utilisant l'app).
 - Te régénérer une nouvelle version de l'app avec cette connexion intégrée.
 
