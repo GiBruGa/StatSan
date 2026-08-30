@@ -2,6 +2,11 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+Cross-project design rules (stack, naming, visual identity/charte graphique, access model,
+data-collection philosophy) live in
+`..\Regles Generales de Conception des Modules UrBizia.md` — read that first, this file only covers
+what's specific to StatSan.
+
 ## What this is
 
 StatSan (renamed from "PointSan Desktop" 2026-08, repo `GiBruGa/StatSan` — was `PointSan-Desktop`) is a single-file curation/analysis tool for the national public-toilet dataset. It's the collaborator-only companion to the field-survey PWA "PointSan Mobile" — Mobile lets anyone report/confirm toilets from the ground; StatSan is where a small number of trusted collaborators reconcile official datasets (Gouv/OSM exports), curate arbitrary POI categories, run statistical "Études" over consolidation entities (EPCI, communes, ports, whatever a study defines), and publish the authoritative base to the shared Supabase backend. The rename was purely cosmetic (name + repo only, no data/behavior change) done to stop "PointSan Desktop" vs "PointSan Mobile" naming confusion — internal identifiers (the `tool_access.tool` key `pointsan_desktop`, storage keys, etc.) deliberately kept their old value rather than triggering a second migration for a cosmetic change; only user-visible text changed. No build step, no package.json, no test suite — the whole app is one HTML file.
